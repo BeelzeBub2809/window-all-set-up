@@ -59,6 +59,11 @@
       "key": "",
       "keyColor": "#94E2D5"
     },
+    {
+      "type": "localip",
+      "key": "󰩟",
+      "keyColor": "#F9E2AF"
+    },
     "break",
     {
       "type": "colors",
